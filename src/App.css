@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(243, 244, 246);
+}
+
+.appContainer {
+  min-height: 100vh;
+  padding: 40px 24px;
+}
+
+.appHeader {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.appHeader h1 {
+  font-size: 40px;
+  color: rgb(17, 24, 39);
+  margin-bottom: 10px;
+}
+
+.appHeader p {
+  font-size: 18px;
+  color: rgb(107, 114, 128);
+  margin-bottom: 10px;
+}
+
+.appHeader h4 {
+  color: rgb(37, 99, 235);
+  font-size: 16px;
+}
+
+.cardGallery {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.appFooter {
+  text-align: center;
+  margin-top: 50px;
+  color: rgb(107, 114, 128);
+  font-size: 14px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .cardGallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .appHeader h1 {
+    font-size: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .appContainer {
+    padding: 30px 16px;
+  }
+
+  .cardGallery {
+    grid-template-columns: 1fr;
+  }
+
+  .appHeader h1 {
+    font-size: 26px;
+  }
+
+  .appHeader p {
+    font-size: 15px;
+  }
+}

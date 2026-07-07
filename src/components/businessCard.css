@@ -1,0 +1,127 @@
+.businessCard {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(229, 231, 235);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+  display: grid;
+  gap: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.businessCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+.cardTop {
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgb(229, 231, 235);
+}
+
+.profileImage {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgb(239, 246, 255);
+}
+
+.cardTop h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(17, 24, 39);
+  line-height: 1.2;
+}
+
+.cardTop h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(37, 99, 235);
+  line-height: 1.3;
+}
+
+.companyName {
+  font-size: 13px;
+  color: rgb(107, 114, 128);
+  line-height: 1.3;
+}
+
+.cardMiddle {
+  display: grid;
+  gap: 12px;
+}
+
+.aboutText {
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgb(55, 65, 81);
+  text-align: center;
+}
+
+.contactInfo {
+  display: grid;
+  gap: 6px;
+}
+
+.contactInfo p {
+  font-size: 13px;
+  color: rgb(75, 85, 99);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.contactInfo span {
+  font-weight: 700;
+  color: rgb(17, 24, 39);
+}
+
+.cardBottom {
+  display: grid;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgb(229, 231, 235);
+}
+
+.skillsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.skillBadge {
+  background-color: rgb(239, 246, 255);
+  color: rgb(30, 64, 175);
+  border: 1px solid rgb(191, 219, 254);
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.availabilityStatus {
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: 10px;
+  line-height: 1.3;
+}
+
+.availableStatus {
+  background-color: rgb(220, 252, 231);
+  color: rgb(22, 101, 52);
+  border: 1px solid rgb(187, 247, 208);
+}
+
+.unavailableStatus {
+  background-color: rgb(254, 226, 226);
+  color: rgb(153, 27, 27);
+  border: 1px solid rgb(254, 202, 202);
+}
